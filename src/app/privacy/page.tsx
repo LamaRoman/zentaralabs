@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy — Attend Xpress | Zentara Labs",
   description:
     "Privacy policy for the Attend Xpress mobile application by Zentara Labs Pvt. Ltd.",
+  alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPolicy() {
@@ -43,7 +44,8 @@ export default function PrivacyPolicy() {
           <h1 className="text-3xl font-bold text-gray-900 mb-2">
             Privacy Policy
           </h1>
-          <p className="text-lg text-gray-500 mb-10">Attend Xpress Mobile Application</p>
+          <p className="text-lg text-gray-500 mb-4">Attend Xpress Mobile Application</p>
+          <p className="mb-8 rounded-lg border border-teal-200 bg-teal-50 p-4 text-sm text-teal-900">Native mobile applications and background field tracking are not publicly available yet. The mobile application privacy policy will be reviewed against the actual released version before publication.</p>
 
           <p>
             Zentara Labs Pvt. Ltd. (&ldquo;we&rdquo;, &ldquo;us&rdquo;,

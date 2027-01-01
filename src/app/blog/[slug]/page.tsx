@@ -125,9 +125,9 @@ export default async function ArticlePage({
             >
               Blog
             </Link>
-            <a href="/#contact" className="btn-primary text-sm px-4 py-2">
+            <Link href="/#contact" className="btn-primary text-sm px-4 py-2">
               Get in Touch
-            </a>
+            </Link>
           </div>
         </div>
       </nav>
@@ -167,8 +167,7 @@ export default async function ArticlePage({
               Built for Nepal, from day one
             </h2>
             <p className="mx-auto mt-3 max-w-md text-white/70">
-              Attend Xpress handles QR attendance, live field tracking and
-              BS-calendar payroll — across every branch, in English or नेपाली.
+              Attend Xpress is preparing its updated web release for QR attendance, leave, roster and BS-calendar payroll. Native apps and live field tracking are not publicly available yet.
             </p>
             <a
               href="https://wa.me/9779761154213"
@@ -176,7 +175,7 @@ export default async function ArticlePage({
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 px-6 py-3 bg-white text-primary rounded-lg font-semibold hover:bg-gray-100 transition-colors shadow-lg"
             >
-              Get started free →
+              Request a demo →
             </a>
           </div>
 
