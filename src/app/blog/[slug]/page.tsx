@@ -167,7 +167,7 @@ export default async function ArticlePage({
               Built for Nepal, from day one
             </h2>
             <p className="mx-auto mt-3 max-w-md text-white/70">
-              Attend Xpress is preparing its updated web release for QR attendance, leave, roster and BS-calendar payroll. Native apps and live field tracking are not publicly available yet.
+              Attend Xpress is available on the web for attendance and HR, with payroll features on eligible plans. Ask our team about current features. Native apps and live field tracking are not publicly available.
             </p>
             <a
               href="https://wa.me/9779761154213"

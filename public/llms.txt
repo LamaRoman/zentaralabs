@@ -5,7 +5,7 @@
 ## Products
 
 - [Zentara Shikshya](https://zentaralabs.com/products/zentara-shikshya): Available school management software for Nepal. Admissions, student records, academics, attendance, report cards, parent portal, fee collection, inventory, accounting and client-generated exports.
-- [Attend Xpress](https://zentaralabs.com/products/attend-xpress): Updated web product preparing for launch. Planned QR attendance, roster, leave, attendance corrections, payroll (Standard/Pro), multi-branch management (Pro). Native Android/iOS apps, live field tracking and biometrics are not publicly available. Statutory reports support preparation, not automatic filing or certification.
+- [Attend Xpress](https://zentaralabs.com/products/attend-xpress): Available as a web product for QR attendance, rosters, leave, payroll on eligible plans and multi-branch management. Confirm features included in the current plan; additional enhancements remain in release preparation. Native Android/iOS apps, live field tracking and biometrics are not publicly available. Statutory reports support preparation, not automatic filing or certification.
 
 ## Pricing in NPR
 
@@ -14,13 +14,13 @@ Zentara Shikshya, monthly / annual:
 - 301–600: Basic 2,500/25,000; Standard 3,500/35,000; Pro 5,000/50,000.
 - 601–1,000: Basic 3,500/35,000; Standard 4,500/45,000; Pro 6,000/60,000.
 - Over 1,000 students: custom quote.
-Attend Xpress planned launch pricing per active employee/month: Basic 49; Standard 99; Pro 149. Confirm taxes and terms with the company. No free-forever plan advertised.
+Attend Xpress web product pricing per active employee/month: Basic 49; Standard 99; Pro 149. Confirm taxes and terms with the company. No free-forever plan advertised.
 
 ## Getting started
 
 - [Step-by-step registration and onboarding](https://zentaralabs.com/getting-started): choose plan, request demo, confirm onboarding, configure organisation, test and start.
 - [Zentara Shikshya existing school sign-in](https://school.zentaralabs.com/): assigned credentials from school onboarding.
-- Attend Xpress: contact the company for demo and availability; no advertised native app download.
+- Attend Xpress: contact the company for a web demo and onboarding; no advertised native app download.
 - [Resources](https://zentaralabs.com/blog): practical HR guides.
 - [Attend Xpress mobile privacy policy](https://zentaralabs.com/privacy): mobile release pending; policy requires review before publication.
 
