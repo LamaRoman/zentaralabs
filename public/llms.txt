@@ -1,56 +1,28 @@
-# Attend Xpress
+# Zentara Labs Pvt. Ltd.
 
-> Attend Xpress is an all-in-one staff attendance, HR and payroll platform built for businesses in Nepal. Employees clock in by scanning QR codes, field teams are tracked live on a map, and payroll runs on the Bikram Sambat (Nepali) calendar — across multiple branches, in English or Nepali. Built by Zentara Labs.
+> Nepal-based software company in Kathmandu. We build Zentara Shikshya for school management and accounting and Attend Xpress for employee attendance, HR and payroll. Product availability, pricing and features below must not be treated as independently verified endorsements.
 
-Attend Xpress helps organisations in Nepal replace paper registers, spreadsheets and expensive biometric hardware with a phone-based system that works for office, retail, multi-branch and field-based teams.
+## Products
 
-## What it does
+- [Zentara Shikshya](https://zentaralabs.com/products/zentara-shikshya): Available school management software for Nepal. Admissions, student records, academics, attendance, report cards, parent portal, fee collection, inventory, accounting and client-generated exports.
+- [Attend Xpress](https://zentaralabs.com/products/attend-xpress): Updated web product preparing for launch. Planned QR attendance, roster, leave, attendance corrections, payroll (Standard/Pro), multi-branch management (Pro). Native Android/iOS apps, live field tracking and biometrics are not publicly available. Statutory reports support preparation, not automatic filing or certification.
 
-- **QR code attendance**: Staff clock in and out by scanning a workplace QR code from the mobile app. Rotating QR codes prevent buddy-punching.
-- **Live field staff tracking**: Admins see the real-time GPS location of field employees on a map while they are on the clock.
-- **Route replay**: Replay the full route a field employee travelled during a shift, including detected stops (where they stopped and for how long).
-- **Payroll & payslips**: Calculate salaries, allowances and deductions, run a Process → Approve → Mark-paid approval workflow, and generate payslips.
-- **Leave management**: Staff request leave; managers approve it in one place with balances tracked automatically.
-- **Multi-branch & geofencing**: Run multiple branches, each with its own geofence, admins and schedules.
-- **Roster & shift planning**: Plan shifts and assign working schedules.
-- **Bikram Sambat calendar**: Attendance, holidays, leave and payroll all work in the Nepali (BS) calendar. UI available in English and Nepali.
-- **Reports & exports**: Generate and export attendance and payroll reports.
-- **Notifications, document management and a full audit log.**
+## Pricing in NPR
 
-## Who it is for
+Zentara Shikshya, monthly / annual:
+- Up to 300 students: Basic 1,500/15,000; Standard 2,500/25,000; Pro 4,000/40,000.
+- 301–600: Basic 2,500/25,000; Standard 3,500/35,000; Pro 5,000/50,000.
+- 601–1,000: Basic 3,500/35,000; Standard 4,500/45,000; Pro 6,000/60,000.
+- Over 1,000 students: custom quote.
+Attend Xpress planned launch pricing per active employee/month: Basic 49; Standard 99; Pro 149. Confirm taxes and terms with the company. No free-forever plan advertised.
 
-Businesses in Nepal that need to track attendance and run payroll for office staff, retail chains with multiple branches, and field teams (sales, delivery, service technicians, security) who work away from a fixed location.
+## Getting started
 
-## Pricing
+- [Step-by-step registration and onboarding](https://zentaralabs.com/getting-started): choose plan, request demo, confirm onboarding, configure organisation, test and start.
+- [Zentara Shikshya existing school sign-in](https://school.zentaralabs.com/): assigned credentials from school onboarding.
+- Attend Xpress: contact the company for demo and availability; no advertised native app download.
+- [Resources](https://zentaralabs.com/blog): practical HR guides.
+- [Attend Xpress mobile privacy policy](https://zentaralabs.com/privacy): mobile release pending; policy requires review before publication.
 
-- **Free**: Unlimited employees, mobile QR clock-in, roster, 30-day history.
-- **Standard (NPR 99/employee/month)**: Geo-fencing, leave management, reports & export, unlimited history.
-- **Professional (NPR 149/employee/month)**: Automatic payroll & payslips, SSF/CIT/TDS, multi-site, field-staff tracking.
-
-No setup fee. Annual billing includes two months free.
-
-## Platforms
-
-- Web dashboard (admin, branch admin, accountant, employee roles)
-- Mobile app for staff (clock in/out, view personal info)
-- Mobile app for admins (monitor attendance and live field-staff locations)
-
-## Company
-
-Attend Xpress is a product of Zentara Labs, based in Kathmandu, Nepal.
-Contact: support@zentaralabs.com · +977 9761154213
-
-## Guides
-
-- QR code vs biometric attendance for Nepali businesses: https://zentaralabs.com/blog/qr-vs-biometric-attendance-nepal
-- How to track field staff location in Nepal: https://zentaralabs.com/blog/track-field-staff-location-nepal
-- Bikram Sambat payroll — why Nepali businesses need BS-calendar software: https://zentaralabs.com/blog/bikram-sambat-payroll-nepal
-- Managing attendance across multiple branches: https://zentaralabs.com/blog/multi-branch-attendance-management
-- How to choose attendance software in Nepal: https://zentaralabs.com/blog/choose-attendance-software-nepal
-- Leave management and the Labor Act 2074: https://zentaralabs.com/blog/leave-management-nepal-labor-act
-
-## Links
-
-- Website: https://zentaralabs.com
-- Product: https://zentaralabs.com/products/attend-xpress
-- Blog: https://zentaralabs.com/blog
+Company contact: support@zentaralabs.com · +977 9761154213 · Kathmandu, Nepal.
+Canonical public site: https://zentaralabs.com/

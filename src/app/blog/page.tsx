@@ -62,9 +62,9 @@ export default function BlogIndex() {
             >
               Home
             </Link>
-            <a href="/#contact" className="btn-primary text-sm px-4 py-2">
+            <Link href="/#contact" className="btn-primary text-sm px-4 py-2">
               Get in Touch
-            </a>
+            </Link>
           </div>
         </div>
       </nav>
